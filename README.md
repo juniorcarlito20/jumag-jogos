@@ -1,6 +1,6 @@
 # JUMAG GAME STUDIOS — Jogos para Android
 
-Downloads oficiais dos jogos do **JUMAG GAME STUDIOS**. Site: https://site-production-7db73531.up.railway.app
+Downloads oficiais dos jogos do **JUMAG GAME STUDIOS**. Site: https://jumag.up.railway.app
 
 ## Jogos
 
